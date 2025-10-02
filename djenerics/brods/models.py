@@ -16,6 +16,8 @@ class Course(models.Model):
         return self.title
 
 
+
+
 class Lesson(models.Model):
     title = models.CharField(max_length=150, verbose_name="Название")
     description = models.TextField(blank=True, null=True, verbose_name="Описание")
